@@ -4,6 +4,8 @@ import 'package:lunchify/createTeam.dart';
 import 'package:lunchify/dashboard.dart';
 import 'package:lunchify/profileSetup.dart';
 import 'package:lunchify/signIn.dart';
+import 'package:lunchify/signUp.dart';
+import 'package:lunchify/teamDashboard.dart';
 
 void main() {
   runApp(const MyApp());
@@ -49,7 +51,7 @@ class MyApp extends StatelessWidget {
           statusBarIconBrightness: Brightness.dark,
           systemNavigationBarColor: Colors.white,
         ),
-        child: SignIn(),
+        child: TeamDashboard(),
       ),
     );
   }
