@@ -1,5 +1,7 @@
 import 'package:flutter/services.dart';
 import 'package:flutter/material.dart';
+import 'package:lunchify/billManagement.dart';
+import 'package:lunchify/createBill.dart';
 import 'package:lunchify/createTeam.dart';
 import 'package:lunchify/dashboard.dart';
 import 'package:lunchify/profileSetup.dart';
@@ -51,7 +53,7 @@ class MyApp extends StatelessWidget {
           statusBarIconBrightness: Brightness.dark,
           systemNavigationBarColor: Colors.white,
         ),
-        child: TeamDashboard(),
+        child: SignUp(),
       ),
     );
   }

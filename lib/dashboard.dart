@@ -1,4 +1,6 @@
 import 'package:flutter/material.dart';
+import 'package:lunchify/billManagement.dart';
+import 'package:lunchify/createBill.dart';
 import 'package:lunchify/createTeam.dart';
 
 class Dashboard extends StatelessWidget {
@@ -90,10 +92,16 @@ class Dashboard extends StatelessWidget {
               ),
               ElevatedButton(
                 style: ElevatedButton.styleFrom(elevation: 0),
-                onPressed: () {},
+                onPressed: () {
+                  Navigator.push(
+                    context,
+                    MaterialPageRoute(builder: (context) => const Createbill()),
+                  );
+                },
                 child: Row(
                   mainAxisAlignment: MainAxisAlignment.center,
                   spacing: 12,
+
                   children: [
                     Icon(Icons.receipt),
                     Text(
@@ -117,7 +125,14 @@ class Dashboard extends StatelessWidget {
                     side: BorderSide(color: Colors.grey),
                   ),
                 ),
-                onPressed: () {},
+                onPressed: () {
+                  Navigator.push(
+                    context,
+                    MaterialPageRoute(
+                      builder: (context) => const BillManagement(),
+                    ),
+                  );
+                },
                 child: Row(
                   mainAxisAlignment: MainAxisAlignment.center,
                   spacing: 12,
@@ -463,7 +478,12 @@ class Dashboard extends StatelessWidget {
         ),
       ),
       floatingActionButton: FloatingActionButton(
-        onPressed: () {},
+        onPressed: () {
+          Navigator.push(
+            context,
+            MaterialPageRoute(builder: (context) => const CreateTeam()),
+          );
+        },
         backgroundColor: Colors.green,
         foregroundColor: Colors.white,
         child: Icon(Icons.add),

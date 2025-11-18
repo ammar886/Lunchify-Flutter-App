@@ -93,13 +93,20 @@ class TeamDashboard extends StatelessWidget {
                         ),
                         child: Padding(
                           padding: const EdgeInsets.all(12.0),
-                          child: Text(
-                            textAlign: TextAlign.center,
-                            'Edit Team',
-                            style: TextStyle(
-                              fontWeight: FontWeight.bold,
-                              fontSize: 14,
-                            ),
+                          child: Row(
+                            spacing: 12,
+                            mainAxisAlignment: MainAxisAlignment.center,
+                            children: [
+                              Icon(Icons.edit),
+                              Text(
+                                textAlign: TextAlign.center,
+                                'Edit Team',
+                                style: TextStyle(
+                                  fontWeight: FontWeight.bold,
+                                  fontSize: 14,
+                                ),
+                              ),
+                            ],
                           ),
                         ),
                       ),
@@ -113,18 +120,153 @@ class TeamDashboard extends StatelessWidget {
                         ),
                         child: Padding(
                           padding: const EdgeInsets.all(12.0),
-                          child: Text(
-                            textAlign: TextAlign.center,
-                            'Open Chat',
-                            style: TextStyle(
-                              fontWeight: FontWeight.bold,
-                              fontSize: 14,
-                            ),
+                          child: Row(
+                            mainAxisAlignment: MainAxisAlignment.center,
+                            spacing: 12,
+                            children: [
+                              Icon(Icons.chat, color: Colors.white),
+                              Text(
+                                textAlign: TextAlign.center,
+                                'Open Chat',
+                                style: TextStyle(
+                                  fontWeight: FontWeight.bold,
+                                  fontSize: 14,
+                                  color: Colors.white,
+                                ),
+                              ),
+                            ],
                           ),
                         ),
                       ),
                     ),
                   ],
+                ),
+                Text(
+                  'Team Members (4)',
+                  style: TextStyle(fontWeight: FontWeight.bold, fontSize: 20),
+                ),
+                Container(
+                  width: double.infinity,
+                  decoration: BoxDecoration(
+                    border: Border.all(color: Colors.grey),
+                    borderRadius: BorderRadius.circular(12),
+                  ),
+                  child: Padding(
+                    padding: const EdgeInsets.all(14.0),
+                    child: Row(
+                      spacing: 12,
+                      children: [
+                        Padding(padding: EdgeInsets.only(left: 12)),
+                        CircleAvatar(
+                          radius: 22,
+                          backgroundImage: AssetImage(
+                            'assets/images/avatar.png',
+                          ),
+                        ),
+                        Column(
+                          spacing: 8,
+                          children: [
+                            Text(
+                              'Alice Johnson',
+                              style: TextStyle(
+                                fontWeight: FontWeight.w600,
+                                fontSize: 14,
+                              ),
+                            ),
+                            Text(
+                              'Product Manager',
+                              style: TextStyle(
+                                fontWeight: FontWeight.w400,
+                                fontSize: 12,
+                              ),
+                            ),
+                          ],
+                        ),
+                      ],
+                    ),
+                  ),
+                ),
+                Container(
+                  width: double.infinity,
+                  decoration: BoxDecoration(
+                    border: Border.all(color: Colors.grey),
+                    borderRadius: BorderRadius.circular(12),
+                  ),
+                  child: Padding(
+                    padding: const EdgeInsets.all(14.0),
+                    child: Row(
+                      spacing: 12,
+                      children: [
+                        Padding(padding: EdgeInsets.only(left: 12)),
+                        CircleAvatar(
+                          radius: 22,
+                          backgroundImage: AssetImage(
+                            'assets/images/avatar.png',
+                          ),
+                        ),
+                        Column(
+                          spacing: 8,
+                          children: [
+                            Text(
+                              'Alice Johnson',
+                              style: TextStyle(
+                                fontWeight: FontWeight.w600,
+                                fontSize: 14,
+                              ),
+                            ),
+                            Text(
+                              'Product Manager',
+                              style: TextStyle(
+                                fontWeight: FontWeight.w400,
+                                fontSize: 12,
+                              ),
+                            ),
+                          ],
+                        ),
+                      ],
+                    ),
+                  ),
+                ),
+                Container(
+                  width: double.infinity,
+                  decoration: BoxDecoration(
+                    border: Border.all(color: Colors.grey),
+                    borderRadius: BorderRadius.circular(12),
+                  ),
+                  child: Padding(
+                    padding: const EdgeInsets.all(14.0),
+                    child: Row(
+                      spacing: 12,
+                      children: [
+                        Padding(padding: EdgeInsets.only(left: 12)),
+                        CircleAvatar(
+                          radius: 22,
+                          backgroundImage: AssetImage(
+                            'assets/images/avatar.png',
+                          ),
+                        ),
+                        Column(
+                          spacing: 8,
+                          children: [
+                            Text(
+                              'Alice Johnson',
+                              style: TextStyle(
+                                fontWeight: FontWeight.w600,
+                                fontSize: 14,
+                              ),
+                            ),
+                            Text(
+                              'Product Manager',
+                              style: TextStyle(
+                                fontWeight: FontWeight.w400,
+                                fontSize: 12,
+                              ),
+                            ),
+                          ],
+                        ),
+                      ],
+                    ),
+                  ),
                 ),
               ],
             ),

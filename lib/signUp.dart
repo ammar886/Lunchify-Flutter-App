@@ -120,7 +120,7 @@ class SignUp extends StatelessWidget {
                       ),
                     ),
                     Padding(padding: EdgeInsets.only(top: 20)),
-                    Text("Don't have an account? Sign Up"),
+                    Text("Don't have an account? Sign In"),
                     Padding(padding: EdgeInsets.all(24)),
                   ],
                 ),
