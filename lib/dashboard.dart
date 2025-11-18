@@ -440,7 +440,17 @@ class Dashboard extends StatelessWidget {
                         ],
                       ),
                       Text(
-                        "Lunch at 'The Corner Cafe' for the weekly sync-up",
+                        "Lunch at 'The Cafe' for the weekly sync-up",
+                        style: TextStyle(
+                          fontFamily: 'Inter',
+                          fontSize: 14,
+                          fontWeight: FontWeight.w400,
+                          color: Colors.black,
+                        ),
+                      ),
+
+                      Text(
+                        "Lunch at 'The Cafe' for the weekly sync-up",
                         style: TextStyle(
                           fontFamily: 'Inter',
                           fontSize: 14,
@@ -488,6 +498,7 @@ class Dashboard extends StatelessWidget {
         foregroundColor: Colors.white,
         child: Icon(Icons.add),
       ),
+
       bottomNavigationBar: BottomNavigationBar(
         unselectedItemColor: Colors.black,
         showUnselectedLabels: true,
